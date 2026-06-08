@@ -8,7 +8,7 @@ I'm open to internships and collaborations where I can contribute and grow.
 
 ## About Me
 
-- Degree: B.Tech in CSE (Artificial Intelligence) — Vels University
+- Degree: B.Tech in CSE (Artificial Intelligence) — Vels University , chennai
 - Location: India
 - Email: sriramrajendrakumar@gmail.com
 - LinkedIn: [sri-ram-rajendra-kumar](https://www.linkedin.com/in/sri-ram-rajendra-kumar-3028a7334)
